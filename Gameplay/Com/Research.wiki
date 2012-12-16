@@ -23,7 +23,7 @@ Using state of the art space-time manipulation field generators it is possible t
 
 * **Signal Amplification:** Using stronger signal emitters and subspace generators it is possible to further boost the 	speed of communication signals.
 
-* ** Ship Module: Communication Tower:* While every ship is equipped with a stock radio frequency listening and emitting array, higher energies and spaces are needed to maintain subspace communications. This module can be equipped on any capital sized ship to receive and send subspace transmissions. The more Communication Towers a fleet has, the stronger it‘s signal strength.
+* ** Ship Module: Communication Tower:** While every ship is equipped with a stock radio frequency listening and emitting array, higher energies and spaces are needed to maintain subspace communications. This module can be equipped on any capital sized ship to receive and send subspace transmissions. The more Communication Towers a fleet has, the stronger it‘s signal strength.
 
 === Tier 4: Quantum Entanglement Communication (QEC) ===
 With the use of quantum-state particles real time holographic communication between two ships is possible. The insane costs of quantum entanglement generators makes this method of contact restricted to the most high-tier vessels. (SUGESTION: If a QEC Generator falls into enemy hands intel could be leaked from all over the empire. So caution is advised)
