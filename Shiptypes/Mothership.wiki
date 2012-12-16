@@ -5,4 +5,4 @@
 The Mothership is the first ship for each player and also the most important one.
 
 == Abilities ==
-* [[Abilities/Emergency_FTL|Emergency_FTL]]
+* [[Abilities/Emergency_FTL|Emergency FTL]]
