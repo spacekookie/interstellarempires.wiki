@@ -3,6 +3,7 @@
 == Content of this Wiki ==
 
 * [[Shiptypes/All_Ships|All Ships]]
+* [[Gameplay/Gamestyles|Different Gamestyles]]
 
 
 == Editing this Wiki ==
