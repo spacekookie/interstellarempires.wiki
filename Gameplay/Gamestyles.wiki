@@ -2,18 +2,20 @@
 
 A player can chose between different styles of playing the game.
 
-== Empire == (Default)
+== Empire ==
 Normal planets, buildings, rather defensive
 
 == Rebel ==
 Maybe more fanatic, more aggressive
 
 == Raider ==
-Not for novice players.
+Raiders do not colonize  planets but have super capital ships that are able to produce ships and a limited amount of resources. Other resources have to be raided from other players/NPC's systems.
 
-No planets but super capital ships that are able to produce ships and a limited amount of resources. Other resources have to be raided from other players/NPC's systems.
 
-If one of a hostile players solar systems is undefended a raider player can choose to "blockade" it.
+== Special abilities ==
+If one of a hostile players solar systems is undefended a raider player can choose to **blockade** it.
+
+The defending player can chose to challenge the blockade at any time by launching a fleet from one of the planets or returning a fleet to this solar system.
 
 **Level 1 Blockade: Block**
 The player will then gain resources based on the amount of ships reinforcing the blockade. The defending players income will be reduced by that amount. Neither defendant nor attacker lose any ships at this level.
@@ -21,7 +23,5 @@ The player will then gain resources based on the amount of ships reinforcing the
 **Level 2 Blockade: Raid**
 The raider ships do not limit themselves to intercepting transport ships but will actively engage in raids on settlements and resource outposts. This will greatly increase the amount of resources the attacking player gains, possibly beyond what the system actually produces resulting in a negative resource balance for the defending player. The attacker may loose ships in the process. 
 
-** Level 3 Blockade: Raze**
+**Level 3 Blockade: Raze**
 At this level the attackers ships will aggressively seek out economical installations of the defending player and destroy them. The attacker will loose ships in these attacks and resource gain for the attacker is minimal. 
-
-The defending player can chose to challenge the blockade at any time by launching a fleet from one of the planets or returning a fleet to this solar system.
