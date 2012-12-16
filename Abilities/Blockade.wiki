@@ -13,7 +13,7 @@ This option is available to rebel and raider players.
 The attacking ships seek out transport ships in the solar system and steal all the resources they can find. The attacking player gains a portion of the solar systems income. 
 Neither defendant nor attacker lose any ships at this level.
 
-==Level 3 Blockade: Raid==
+===Level 3 Blockade: Raid===
 This option is available to raider players.
 
 The raider ships do not limit themselves to intercepting transport ships but will actively engage in raids on settlements and resource outposts. This will greatly increase the amount of resources the attacking player gains, possibly beyond what the system actually produces resulting in a negative resource balance for the defending player. 
