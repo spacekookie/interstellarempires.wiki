@@ -6,6 +6,7 @@ A small introduction to the military outpost
 Outposts are giant space stations that can only be constructed in claimed systems. It is however also able to hold sovereignty and act as a forward military base. Constructing outposts is cheaper than erecting a colony, however does not produce any income. 
 
 Outposts act as military resupply stations, forward military defence lines and communication nodes.
+
 {{Data/Communication/Outpost_Overview.jpg|A military outpost}}
 
 == Construction ==
