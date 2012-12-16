@@ -1,4 +1,4 @@
-A list of possible states for ideas in this wiki
+== A list of possible states  ==
 
 || **Suggestion** || A new idea that can be discussed ||
 || **Accepted** || An idea that should be added to the game ||
