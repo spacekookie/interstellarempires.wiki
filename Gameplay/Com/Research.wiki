@@ -1,12 +1,36 @@
 **[[Status]]:** Suggestion
 
-A list of research options related to communication
+A list of research options available to players to make their communication more sophisticated.
 
-== Introduction ==
-A list of research options available to the players to increase their communication potential
+=== Tier 1: Satellite Dishes ===
+The first technology to enable interplanetary communications. Without these, ships will not be able to even enter orbit of a planet. The delay in communication increases exponentially with increasing distance between a ship and the planet. Also, building multiple satellite dishes will decrease the lag logarithmically.
+ 
+* **Electromagnetic Wave Manipulation:** The systematic manipulation of electromagnetic waves and the alternation of length and speed make it possible for classic radio signals to travel faster, decreasing communication lag. Will however not reach light speed.
 
-EDIT THIS ONLINE
+* **iHub Module: Dish Arrays:** Smaller variants of the planetary satellite dishes can be mounted to the iHub to create 	more complex communication networks and relay information out of orbit of a planet to 	nearby ships with less interference and distance.
 
+=== Tier 2: Laser Arrays ===
+With the ability to use photons to code messages into binary signals, these arrays fire a stream of light up into the sky where a satellite will receive and relay the information. However, due to the need for stationary emitters and receivers this technology can not be used to contact ships.
+
+* **Multi-spectrum photon generation:** This research project tries to use different coloured photons to increase the amount of data that can be sent and received. Will increase the bandwidth of laser-based connections.
+
+* **iHub Module: Laser Arrays:** The need for stationary emitters and receivers make the Laser Beam Communication 	technology ideal for communication between iHubs. Although they orbit celestial bodies their orbit speeds and vectors can carefully be calculated and predicted by other iHubs, making it possible to aim at the exact spot of a receiver over an entire solar system. This is however not perfect. Solar flares, anomalies and other interferences of any sort can 	interrupt the laser based communication. Also it is possible for an iHub to orbit behind a planet, so that direct communication via lasers is not possible.
+
+* **Infrastructure Module: Laser Array Satellites:** To counter the problem of iHubs orbiting behind planets and not having a direct sight on each other, these satellite networks can be deployed in geosynchronous orbits of a planet to relay the laser beams into different directions. Decreases the loss of information and 	communication delay.
+
+=== Tier 3: Subspace Communication ===
+Using state of the art space-time manipulation field generators it is possible to open a hole into subspace. In these dimensions of space-time the classic and most quantum mechanical laws of physics no longer exist, enabling communication signals to vastly surpass the speed of light
+
+* **Signal Amplification:** Using stronger signal emitters and subspace generators it is possible to further boost the 	speed of communication signals.
+
+* ** Ship Module: Communication Tower:* While every ship is equipped with a stock radio frequency listening and emitting array, higher energies and spaces are needed to maintain subspace communications. This module can be equipped on any capital sized ship to receive and send subspace transmissions. The more Communication Towers a fleet has, the stronger it‘s signal strength.
+
+=== Tier 4: Quantum Entanglement Communication (QEC) ===
+With the use of quantum-state particles real time holographic communication between two ships is possible. The insane costs of quantum entanglement generators makes this method of contact restricted to the most high-tier vessels. (SUGESTION: If a QEC Generator falls into enemy hands intel could be leaked from all over the empire. So caution is advised)
+
+* **Holographic Entanglement:** A holographic projection system for scout and super-capital ships. QEC has no speed limit and infinate range and is stock equipped on every tactical scout vessel (Frigate and Cruiser sized)
+
+* **Deep Space Station Module: QEC Array:** The Deep Space Station can be upgraded with a QEC Generator to create real time communication with the corresponding homeworld. Makes remote research and strategic missions a lot easier.
 
 == Also relevant ==
 * [[Gameplay/Communication|Introduction to Communication]]
