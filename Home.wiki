@@ -3,3 +3,9 @@
 == Content of this Wiki ==
 
 * [[Shiptypes/All_Ships|All Ships]]
+
+
+== Editing this Wiki ==
+Editing pages is easy. Just click the edit button and use normal Wiki Syntax.
+
+If you are going to create new pages please checkout the wiki and create the files on your computer in the appropriate directory and using the .wiki file extensions. Creating a new file from the website will create a .md (markdown) file.
