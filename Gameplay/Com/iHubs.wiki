@@ -8,9 +8,11 @@ Before Subspace Communication classic radio signals are used to relay orders. Th
 
 == Infrastructure Hubs ==
 Infrastructure Hubs (iHubs) are small to medium sized space stations that will orbit any celestial body (planet,moon or large Outpost) and create an anchor point for trade ships and communication signals to be dispatched at FTL (Faster Than Light) speeds. The following two pictures will be used to explain:
+
 {{Data/Communication/Basic_Solarsystem.jpg|A small star system}}
 
 This is a small solar system with a red dwarf star and three planets. Celestial bodies will actually orbit around their star which makes iHubs even more important as the distance between two planets will change. For a trade network that means fluctuating income and vulnerability to pirate (NPC or Player) raids!
+
 {{Data/Communication/iHubs_Overview.jpg|An Infrastructure Hub}}
 
 The iHub in the orbit of a planet will manage all of the outgoing and incoming products and raw materials, population that travels to different planets, new recruits and intel.
