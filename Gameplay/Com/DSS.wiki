@@ -4,7 +4,11 @@ A small introduction to Deep Space Stations (Short DSS)
 
 == Introduction ==
 The counterpart of the outpost is the deep space station. It can be deployed in any system. It does not require an orbit, ignores sovereignty but can also not claim and hold it. It is a hybrid military and civilian base thus can be used for fleet supply but also remote research.
+
 {{Data/Communication/DSS_Overview.jpg|A deep space station}}
+
+== Construction ==
+Deep Space Stations can easily be deployed with cargo ships and a carrier with construction drones. The station will be able to mount defence batteries and install upgrades depending on what the player wants to do with it.
 
 == Communication ==
 Regarding communication the only difference between an outpost and a DSS is the number of connections it supports. It can only maintain connection with four different nodes around it. They will be automatically chosen depending on the usefulness of the connection, can however be overwritten by the player.
