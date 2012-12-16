@@ -1,3 +1,3 @@
 # List of all ships
 
-[[Mothership]]
+|| [Mothership](Mothership) || The heart of each empire ||
