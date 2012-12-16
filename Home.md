@@ -2,7 +2,7 @@
 
 
 # Contents
-* [All Shiptypes](Shiptypes/all_ships)
+* [All Shiptypes](Shiptypes/All_Ships)
 
 ## Wiki features
 
