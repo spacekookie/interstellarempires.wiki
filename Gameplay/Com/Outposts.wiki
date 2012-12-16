@@ -6,14 +6,14 @@ A small introduction to the military outpost
 Outposts are giant space stations that can only be constructed in claimed systems. It is however also able to hold sovereignty and act as a forward military base. Constructing outposts is cheaper than erecting a colony, however does not produce any income. 
 
 Outposts act as military resupply stations, forward military defence lines and communication nodes.
-
 {{Data/Communication/Outpost_Overview.jpg|A military outpost}}
 
-== Details ==
+== Construction ==
+To build a military outpost in a neutral system you need to dispatch cargo ships with a carrier (and construction drones) to a system, pick a location (anywhere that can orbit the star uninterrupted), then let the assembly of the outpost begin, midway launch an iHub into orbit of the outpost, let that Hub claim sovereignty and create an FTL anchor point, and then finish building the outpost.
+
+== Communication ==
 If a player has researched Subspace Communication it enables them to create interstellar communication networks. Whereas nodes are small, cheap and easy to destroy, outposts are a lot more expensive, hard to destroy and take up a lot of space.
 Outposts that act as communication nodes can maintain connection to all six systems around them, making them ideal central hubs for every military operation. It also lets players expand into systems for military assaults without having to worry about a colony that has more demands and needs than a military base.
-
-
 
 == Also relevant ==
 * [[Gameplay/Communication|Introduction to Communication]]
