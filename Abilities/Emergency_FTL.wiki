@@ -1,0 +1,4 @@
+**[[Status]]:** Suggestion
+
+== Description ==
+An ability that allows a ship to engage an emergency FTL drive when it is close to destruction. This removes the ship from the battle and returns it to a pre-determined location (i.e. the players home planet).
