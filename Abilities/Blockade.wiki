@@ -1,3 +1,4 @@
+= Systemwide Blockade =
 Players can chose to **blockade** a hostile solar system as long as it is undefended. The amount of resources affected depends on the size of the solar system and the number of ships reinforcing the blockade. 
 
 **Level 1 Blockade: Block**
