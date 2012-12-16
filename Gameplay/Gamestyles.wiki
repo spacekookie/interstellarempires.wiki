@@ -15,8 +15,6 @@ Raiders do not colonize  planets but have super capital ships that are able to p
 == Special abilities ==
 If one of a hostile players solar systems is undefended a raider player can choose to **blockade** it.
 
-The defending player can chose to challenge the blockade at any time by launching a fleet from one of the planets or returning a fleet to this solar system.
-
 **Level 1 Blockade: Block**
 The player will then gain resources based on the amount of ships reinforcing the blockade. The defending players income will be reduced by that amount. Neither defendant nor attacker lose any ships at this level.
 
@@ -25,3 +23,5 @@ The raider ships do not limit themselves to intercepting transport ships but wil
 
 **Level 3 Blockade: Raze**
 At this level the attackers ships will aggressively seek out economical installations of the defending player and destroy them. The attacker will loose ships in these attacks and resource gain for the attacker is minimal. 
+
+The defending player can chose to challenge the blockade at any time by launching a fleet from one of the planets or returning a fleet to this solar system.
