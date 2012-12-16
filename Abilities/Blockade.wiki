@@ -1,0 +1,29 @@
+Players can chose to **blockade** a hostile solar system as long as it is undefended. The amount of resources affected depends on the size of the solar system and the number of ships reinforcing the blockade. 
+
+**Level 1 Blockade: Block**
+This option is available to all players. 
+
+Resources caught in this blockade are lost to all players. 
+
+Neither defendant nor attacker lose any ships at this level.
+
+**Level 2 Blockade: Intercept** 
+This option is available to rebel and raider players.
+
+The attacking ships seek out transport ships in the solar system and steal all the resources they can find. The attacking player gains a portion of the solar systems income. 
+
+Neither defendant nor attacker lose any ships at this level.
+
+**Level 3 Blockade: Raid**
+This option is available to raider players.
+
+The raider ships do not limit themselves to intercepting transport ships but will actively engage in raids on settlements and resource outposts. This will greatly increase the amount of resources the attacking player gains, possibly beyond what the system actually produces resulting in a negative resource balance for the defending player. 
+
+The attacker may loose ships in the process. 
+
+**Level 4 Blockade: Raze**
+This option is available to raider players.
+
+At this level the attackers ships will aggressively seek out economical installations of the defending player and destroy them. The attacker will loose ships in these attacks and resource gain is minimal. 
+
+The defending player can chose to challenge the blockade at any time by launching a fleet from one of the planets or returning a fleet to this solar system.
