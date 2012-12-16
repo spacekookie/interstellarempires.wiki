@@ -3,22 +3,19 @@
 A small introduction to the military outpost
 
 == Introduction ==
-Commanding fleets in other solar systems, lightyears away from your home planet or the nearest outpost or colony shouldn't be as easy as it sounds. The following graphic will be used to explain:
+Outposts are giant space stations that can only be constructed in claimed systems. It is however also able to hold sovereignty and act as a forward military base. Constructing outposts is cheaper than erecting a colony, however does not produce any income. 
 
-~ EXPLANATORY GRAPHIC HERE 
+Outposts act as military resupply stations, forward military defence lines and communication nodes.
+{{Data/Communication/Outpost_Overview.jpg|A military outpost}}
 
-The attack path from your „Home system“ to an „Enemy system“ leads through a series of unclaimed space. **Without any research** on the area of communication everything concerning the attack fleet, that is on the way to the enemy system, will be delayed by an increasing amount, based on the distance to the Home system. That means, that even if the player is looking into a system, following the fleets movement, it will be delayed by a couple of minutes. 
+== Details ==
+If a player has researched Subspace Communication it enables them to create interstellar communication networks. Whereas nodes are small, cheap and easy to destroy, outposts are a lot more expensive, hard to destroy and take up a lot of space.
+Outposts that act as communication nodes can maintain connection to all six systems around them, making them ideal central hubs for every military operation. It also lets players expand into systems for military assaults without having to worry about a colony that has more demands and needs than a military base.
 
-== Basic solution ==
-Players will be able to deploy communication nodes in systems without colonising or claiming it. It is a cheap way to establish faster, almost lag-free interstellar communication (Depending on the level of research done).
-
-~ ANOTHER AMAZING PICTURE HERE ~
-
-With a communication link shown in the picture above the lag between issuing orders and unit feedback should be relatively minimal. Com nodes can however be easily destroyed and should not be left unguarded for a large scale invasion force.
 
 
 == Also relevant ==
+* [[Gameplay/Communication|Introduction to Communication]]
 * [[Gameplay/Com/iHubs|iHubs]]
-* [[Gameplay/Com/Outposts|Outposts]]
 * [[Gameplay/Com/DSS|Deep Space Stations]]
 * [[Gameplay/Com/Research|Research]]
