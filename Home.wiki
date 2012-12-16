@@ -4,6 +4,7 @@
 
 * [[Shiptypes/All_Ships|All Ships]]
 * [[Gameplay/Gamestyles|Different Gamestyles]]
+* [[Gameplay/Communication|Communication Concept]]
 
 
 == Editing this Wiki ==
