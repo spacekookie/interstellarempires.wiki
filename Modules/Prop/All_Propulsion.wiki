@@ -1,0 +1,9 @@
+**[[Status]]:** Suggestion
+
+== List of all Propulsion Methods ==
+
+|| [[Modules/Prop/Sublight|Sublight Drive]] || Standard drive for all ships ||
+|| [[Modules/Prop/Photon|Photon Drive]] || Near speed of light travel for scout and tactical ships ||
+|| [[Modules/Prop/SUB_FTL|Sub-Class FTL]] || Standard FTL drive for sub-capital ships and transporters ||
+|| [[Modules/Prop/CAP_FTL|Capital FTL]] || Standard FTL drive for capital class ships ||
+|| [[Modules/Prop/Traverse|FTL Traverse Drive]] || Improved FTL drive for tactical and super capital ships ||

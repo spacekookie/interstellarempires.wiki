@@ -1,0 +1,5 @@
+= Sub-class FTL Drive =
+**[[Status]]:** Suggestion 
+
+== Description ==
+A standard FTL drive for sub-capital ships and transport vessels. Subspace or Warpdrive? Or something fancy in between?
