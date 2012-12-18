@@ -3,9 +3,9 @@
 == Content of this Wiki ==
 
 * [[Shiptypes/All_Ships|All Ships]]
+* [[Modules/Prop/All_Propulsion|Propulsion Modules]]
 * [[Gameplay/Gamestyles|Different Gamestyles]]
 * [[Gameplay/Communication|Communication Concept]]
-
 
 == Editing this Wiki ==
 Editing pages is easy. Just click the edit button and use normal Wiki Syntax.
