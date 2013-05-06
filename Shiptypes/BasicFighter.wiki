@@ -9,8 +9,10 @@ They are excellent at defending Bomber squadrons, scouting steroid belts or to u
 HP: 10
 Shields: None
 * [[Gameplay/Combat/DPR|DPR]]: 5
+
 Base Speed: 65'000 km/h
-[[Gameplay/Fuel|Fuel Cap]: 50
+
+[[Gameplay/Fuel|Fuel Cap]]: 50
 
 == Abilities ==
 * [[Abilities/BasicFighter_EMP|EMP Blast]]

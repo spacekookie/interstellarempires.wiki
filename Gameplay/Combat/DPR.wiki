@@ -7,4 +7,4 @@ Combat is being done in rounds. Each round will take 60 seconds on the servers t
 
 == Subtopics ==
 I will add more specific pages about combat here later.
-@Katharina
+@KateTheAwesome
