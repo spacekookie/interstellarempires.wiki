@@ -1,0 +1,6 @@
+**[[Status]]:** Suggestion
+
+== Description ==
+An ability that allows the Basic Fighter to drop an EMP charge onto a target ship or submodule. Depending on the electromagnetic strength, armour and shields of that ship and the research level of the ability the charge might disable the target ship or submodule of that ship for a limited amount of time.
+
+If used correctly this ability can disable key components of an enemy fleet. If not, it will do absolutely nothing and just waste materials.
