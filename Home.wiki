@@ -7,6 +7,9 @@
 * [[Gameplay/Gamestyles|Different Gamestyles]]
 * [[Gameplay/Communication|Communication Concept]]
 
+== Game Meta (Architecture) ==
+* [[Architecture/Architecture|Game Design behind the curtains]]
+
 == Editing this Wiki ==
 Editing pages is easy. Just click the edit button and use normal Wiki Syntax.
 
