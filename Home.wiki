@@ -9,6 +9,7 @@
 
 == Game Meta (Architecture) ==
 * [[Architecture/Architecture|Game Design behind the curtains]]
+* [[Architecture/Howto|How to use the R2 custom game APIs]]
 
 == Editing this Wiki ==
 Editing pages is easy. Just click the edit button and use normal Wiki Syntax.

@@ -1,0 +1,12 @@
+**[[Status]]:** Implemented
+
+The GameCore extends the R2Core which again implements the ApplicationListener interface to provide an interface for LibGDX and the LWJGLApplication Interface!
+The main modification of the R2Core is that, besides a single Screen variable, it has a deque of R2Overlays and a singleton InputMatrix attached to it.
+The rendering loop takes priority of Overlays over Screens and after each frame the InputMatrix updateSlaves() method is being called.
+
+The GameCore itself is a singleton class!
+
+== Other articles of interest ==
+* [[Architecture/Client/InputMatrix|InputMatrix]]
+* [[Architecture/Client/GameScreen|R2Game Screen]]
+* [[Architecture/Client/Overlays|R2Game Overlays]]

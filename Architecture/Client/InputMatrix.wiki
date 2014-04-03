@@ -1,0 +1,16 @@
+**[[Status]]:** Implemented
+
+The InputMatrix (or InputManifold) is a singleton class attached to the GameCore that will be called and updated with every game-frame. It has complete access to the GameCore and super-GameCore game state values. It checks what screen the game is currently on and automatically calls the apropriate function to switch the input source in LibGDX.
+
+To use it a class needs to extend the R2Screen which in itself again implements the stock LibGDX Screen. This means that the R2Screen elements can be cast onto normal LibGDX functions but augment them in scenarios where it's reccomended.
+
+Each R2Screen implementation will have the method public void setInputPrimary() which MUST contain all the Gdx.input calls of the class. It is recomended to not instantiate handlers in that method as if garbage collection hasn't removed an instance of it yet, it will create douplicates of the same input sources.
+
+== Differences between Overlays and Screens ==
+A R2Screen is defined as a rendering stack that takes up the entire viewport and only has one instance in the GameCore.
+A R2Overlay is a rendering stack as well that takes up the entire viewport BUT it can have multiple instances in the GameCore as well as stacked Overlays in the 'overlays' deque of the GameCore.
+
+== Other articles of interest ==
+* [[Architecture/Client/GameCore|R2Game Core]]
+* [[Architecture/Client/GameScreen|R2Game Screen]]
+* [[Architecture/Client/Overlays|R2Game Overlays]]
