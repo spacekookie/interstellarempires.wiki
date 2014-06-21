@@ -1,5 +1,7 @@
 = Welcome =
 
+Public development snapshots: https://github.com/SpaceKookie/interstellarempires/tree/develop
+
 == Content of this Wiki ==
 
 * [[Shiptypes/All_Ships|All Ships]]
