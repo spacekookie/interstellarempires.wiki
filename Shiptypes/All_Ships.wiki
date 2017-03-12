@@ -1,4 +1,0 @@
-== List of all ships ==
-
-|| [[Shiptypes/Mothership|Mothership]] || The heart of each empire ||
-|| [[Shiptypes/BasicFighter|Basic Fighter]] || Cheap unit to be mass produced ||

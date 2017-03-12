@@ -1,8 +1,0 @@
-= The Mothership =
-**[[Status]]:** Suggestion 
-
-== Description ==
-The Mothership is the first ship for each player and also the most important one.
-
-== Abilities ==
-* [[Abilities/Emergency_FTL|Emergency FTL]]

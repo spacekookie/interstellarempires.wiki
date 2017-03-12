@@ -1,5 +1,0 @@
-= Photonic Drive =
-**[[Status]]:** Suggestion 
-
-== Description ==
-A more improved Sublight drive that can accelerate small ships to almost 3/4c. Only suitable for frigate sized scouts and drones.

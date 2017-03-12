@@ -1,6 +1,0 @@
-= Traverse Drive =
-**[[Status]]:** Suggestion 
-
-== Description ==
-Improved FTL drive for super capital ships that opens a rift in space to allow more or less instantaneous travel to distant star systems. The supercap will be deactivated due to the intense power drain after a jump.
-Same technology as the [[Abilities/Emergency_FTL|Emergency FTL Drive]]

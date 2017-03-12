@@ -1,5 +1,0 @@
-= Capital FTL Drive =
-**[[Status]]:** Suggestion 
-
-== Description ==
-The capital ship variant of the Sub-FTL drive. Able to move much larger objects to FTL speed. At significantly higher energy costs that is.

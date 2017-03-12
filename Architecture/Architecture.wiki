@@ -1,8 +1,0 @@
-**[[Status]]:** Implemented
-
-This wiki will outline the architecture decisions behind the game framework and server.
-
-== Object Structure ==
-Following is a chart that depicts the object structure in the framework for basic GameObjects (not including Modules or Weapons) and their inheritance.
-
-{{Data/Architecture/ObjectStructure.png|Basic Object structure in the game framework}}
