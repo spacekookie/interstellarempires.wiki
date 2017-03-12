@@ -2,12 +2,12 @@
 
 The idea behind object traits is simple. Java has no multiple inheritance. Sometimes objects can be grouped by "type" easily but not by functionality. 
 
-For example, Asteroid, Planet, Moon and Star are all celestial types. Thus they are categorised as such. But...Asteroid is not orbitable while the others are. 
+For example, `Asteroid`, `Planet`, `Moon` and `Star` are all celestial types. Thus they are categorised as such. But...Asteroid is not orbitable while the others are. 
 
 Instead of splitting up the objects via sub-classes into groups or Orbitable, Non-Orbitable, we assign a trait that handles functionality (or signals to an object that functionality must be implemented).
 
 
-## Implementations
+### Implementations
 
 Traits are interfaces that dictate what functions need to be available for an object to function properly. Additionally to letting objects implement functions they can however also provide static function bodies shared across all objects that implement the interface type.
 
